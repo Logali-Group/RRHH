@@ -1,0 +1,7 @@
+code;name;descr;category
+HOTEL;Hotel;Alojamiento nacional o internacional;TRAVEL
+FLIGHT;Vuelo;Billetes de avión;TRAVEL
+TAXI;Taxi/VTC;Transporte terrestre urbano;TRANSPORT
+MEAL_CLIENT;Comida con Cliente;Representación comercial;MEALS
+MEAL_SOLO;Comida Individual;Dieta de viaje;MEALS
+OFFICE_SUP;Material Oficina;Compras menores;OTHERS

@@ -1,0 +1,7 @@
+ID;employee_ID;expenseReportName;expenseDate;tripPurpose;tripStartDate;tripEndDate;destination;costCenter_code;project_code;totalAmount;currency_code;status_code;submissionDate;approver_ID;approvalDate;approvalComments;paymentStatus_code;paymentDate;policyCompliant
+9b3c5d6e-7f8a-40b1-c2d3-e4f5a6b7c8d9;66fba9e8-ca90-45e6-b687-0ec6574c47d9;Viaje a Conferencia Tech;2023-10-01;Asistencia a conferencia anual;2023-10-01;2023-10-05;San Francisco, US;CC-001;PRJ-A1;1250.00;USD;D;;;;;;;true
+a0b1c2d3-e4f5-46a7-b8c9-d0e1f2a3b4c5;6eb2da8c-9008-40cf-8a10-be6ba3c0080a;Visita a Cliente XYZ;2023-10-15;Reunión de proyecto y cierre de ventas;2023-10-15;2023-10-17;Londres, UK;CC-001;PRJ-A1;850.50;GBP;D;;;;;;;true
+b1c2d3e4-f5a6-47b8-c9d0-e1f2a3b4c5d6;3b8b7040-613c-45f0-9807-10b087ecbd44;Capacitación Interna;2023-10-20;Curso de certificación;2023-10-20;2023-10-22;Madrid, ES;CC-002;;450.00;EUR;D;;;;;;;true
+c2d3e4f5-a6b7-48c9-d0e1-f2a3b4c5d6e7;672e37b8-8cce-4840-87c9-99087dd69458;Gastos de Oficina Octubre;2023-10-31;Suministros y comidas de equipo;;;;CC-002;;120.75;EUR;D;;;;;;;true
+d3e4f5a6-b7c8-49d0-e1f2-a3b4c5d6e7f8;330182fa-3984-4e43-bd39-e6728ba476c9;Viaje de Ventas Q4;2023-11-05;Gira de prospección;;;;CC-003;PRJ-B2;2100.00;USD;D;;;;;;;true
+e4f5a6b7-c8d9-40e1-f2a3-b4c5d6e7f8a9;19b72aea-9770-4151-83df-ebfd1a8556e2;Cena de Equipo Fin de Año;2023-11-15;Celebración de logros del equipo;;;;CC-003;;350.00;USD;D;;;;;;;true

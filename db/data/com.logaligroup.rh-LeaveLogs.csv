@@ -1,0 +1,1 @@
+ID,request_ID,createdAt,createdBy,modifiedAt,modifiedBy,approver_ID,approverName,approvalLevel,approvalSequence,action,actionDate,actionTime,comments,rejectionReason,conditions,delegatedFrom,delegatedTo,delegationReason,delegationStart,delegationEnd,requestedAmount,approvedAmount,currency_code,ipAddress,deviceInfo,approvalMethod

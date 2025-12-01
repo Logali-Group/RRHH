@@ -1,0 +1,4 @@
+code;name;descr
+BANK_TRANSFER;Transferencia Bancaria;Pago directo a cuenta SEPA/SWIFT
+CREDIT_CARD;Tarjeta Corporativa;Liquidación contra tarjeta de empresa
+CHECK;Cheque;Emisión de cheque físico

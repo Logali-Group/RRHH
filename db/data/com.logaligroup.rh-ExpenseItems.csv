@@ -1,0 +1,25 @@
+ID;request_ID;expenseType_code;expenseDate;description;amount;currency_code;amountLocal;currencyLocal_code;exchangeRate;vendorName;receiptNumber;taxAmount;country_code;billable
+f5a6b7c8-d9e0-41f2-a3b4-c5d6e7f8a9b0;9b3c5d6e-7f8a-40b1-c2d3-e4f5a6b7c8d9;FLIGHT;2023-10-01;Vuelo Ida/Vuelta SFO;800.00;USD;800.00;USD;1.00;Delta Airlines;DL123;50.00;US;false
+0a1b2c3d-4e5f-46a7-b8c9-d0e1f2a3b4c5;9b3c5d6e-7f8a-40b1-c2d3-e4f5a6b7c8d9;HOTEL;2023-10-05;Alojamiento 4 noches;400.00;USD;400.00;USD;1.00;Marriott SFO;H987;45.00;US;false
+1b2c3d4e-5f6a-47b8-c9d0-e1f2a3b4c5d6;9b3c5d6e-7f8a-40b1-c2d3-e4f5a6b7c8d9;MEAL;2023-10-02;Cena primer día;35.00;USD;35.00;USD;1.00;Restaurant XYZ;R555;3.50;US;false
+2c3d4e5f-6a7b-48c9-d0e1-f2a3b4c5d6e7;9b3c5d6e-7f8a-40b1-c2d3-e4f5a6b7c8d9;TAXI;2023-10-05;Taxi al aeropuerto;15.00;USD;15.00;USD;1.00;Uber;U777;0.00;US;false
+3d4e5f6a-7b8c-49d0-e1f2-a3b4c5d6e7f8;a0b1c2d3-e4f5-46a7-b8c9-d0e1f2a3b4c5;FLIGHT;2023-10-15;Vuelo a Londres;450.00;GBP;558.00;USD;1.24;British Airways;BA456;30.00;GB;true
+4e5f6a7b-8c9d-40e1-f2a3-b4c5d6e7f8a9;a0b1c2d3-e4f5-46a7-b8c9-d0e1f2a3b4c5;HOTEL;2023-10-17;Hotel Londres 2 noches;300.00;GBP;372.00;USD;1.24;Hilton London;H321;40.00;GB;true
+5f6a7b8c-9d0e-41f2-a3b4-c5d6e7f8a9b0;a0b1c2d3-e4f5-46a7-b8c9-d0e1f2a3b4c5;MEAL_CLIENT;2023-10-16;Cena con Cliente XYZ;80.00;GBP;99.20;USD;1.24;The Ivy;R888;15.00;GB;true
+6a7b8c9d-0e1f-42a3-b4c5-d6e7f8a9b0c1;a0b1c2d3-e4f5-46a7-b8c9-d0e1f2a3b4c5;TRANSIT;2023-10-16;Metro y transporte local;20.50;GBP;25.42;USD;1.24;TfL;T111;0.00;GB;false
+7b8c9d0e-1f2a-43b4-c5d6-e7f8a9b0c1d2;b1c2d3e4-f5a6-47b8-c9d0-e1f2a3b4c5d6;TRAIN;2023-10-20;Tren AVE a Madrid;120.00;EUR;120.00;EUR;1.00;Renfe;R123;10.00;ES;false
+8c9d0e1f-2a3b-44c5-d6e7-f8a9b0c1d2e3;b1c2d3e4-f5a6-47b8-c9d0-e1f2a3b4c5d6;HOTEL;2023-10-22;Hotel Madrid 2 noches;250.00;EUR;250.00;EUR;1.00;NH Hoteles;H555;25.00;ES;false
+9d0e1f2a-3b4c-45d6-e7f8-a9b0c1d2e3f4;b1c2d3e4-f5a6-47b8-c9d0-e1f2a3b4c5d6;MEAL;2023-10-20;Comida durante curso;45.00;EUR;45.00;EUR;1.00;Restaurante Sol;R222;4.50;ES;false
+0e1f2a3b-4c5d-46e7-f8a9-b0c1d2e3f4a5;b1c2d3e4-f5a6-47b8-c9d0-e1f2a3b4c5d6;TAXI;2023-10-22;Taxi a estación;35.00;EUR;35.00;EUR;1.00;Taxi Madrid;T333;3.50;ES;false
+1f2a3b4c-5d6e-47f8-a9b0-c1d2e3f4a5b6;c2d3e4f5-a6b7-48c9-d0e1-f2a3b4c5d6e7;OFFICE;2023-10-31;Material de oficina vario;55.25;EUR;55.25;EUR;1.00;Papelería Central;P999;11.60;ES;false
+2a3b4c5d-6e7f-48a9-b0c1-d2e3f4a5b6c7;c2d3e4f5-a6b7-48c9-d0e1-f2a3b4c5d6e7;MEAL_TEAM;2023-10-31;Almuerzo de equipo mensual;45.50;EUR;45.50;EUR;1.00;Pizzería Napoli;R777;4.55;ES;false
+3b4c5d6e-7f8a-49b0-c1d2-e3f4a5b6c7d8;c2d3e4f5-a6b7-48c9-d0e1-f2a3b4c5d6e7;COFFEE;2023-10-31;Café y snacks para la oficina;15.00;EUR;15.00;EUR;1.00;Café Aroma;C111;1.50;ES;false
+4c5d6e7f-8a9b-40c1-d2e3-f4a5b6c7d8e9;c2d3e4f5-a6b7-48c9-d0e1-f2a3b4c5d6e7;POSTAGE;2023-10-31;Envío de documentos;5.00;EUR;5.00;EUR;1.00;Correos;P222;1.05;ES;false
+5d6e7f8a-9b0c-41d2-e3f4-a5b6c7d8e9f0;d3e4f5a6-b7c8-49d0-e1f2-a3b4c5d6e7f8;FLIGHT;2023-11-05;Vuelos múltiples gira de ventas;1200.00;USD;1200.00;USD;1.00;United Airlines;UA789;80.00;US;false
+6e7f8a9b-0c1d-42e3-f4a5-b6c7d8e9f0a1;d3e4f5a6-b7c8-49d0-e1f2-a3b4c5d6e7f8;HOTEL;2023-11-10;Hoteles varias ciudades (5 noches);600.00;USD;600.00;USD;1.00;Hilton / Marriott;H999;75.00;US;false
+7f8a9b0c-1d2e-43f4-a5b6-c7d8e9f0a1b2;d3e4f5a6-b7c8-49d0-e1f2-a3b4c5d6e7f8;CAR_RENTAL;2023-11-05;Alquiler de coche 5 días;250.00;USD;250.00;USD;1.00;Hertz;C555;35.00;US;false
+8a9b0c1d-2e3f-44a5-b6c7-d8e9f0a1b2c3;d3e4f5a6-b7c8-49d0-e1f2-a3b4c5d6e7f8;FUEL;2023-11-10;Gasolina coche alquiler;50.00;USD;50.00;USD;1.00;Shell;F111;5.00;US;false
+9b0c1d2e-3f4a-45b6-c7d8-e9f0a1b2c3d4;e4f5a6b7-c8d9-40e1-f2a3-b4c5d6e7f8a9;MEAL_TEAM;2023-11-15;Cena de celebración anual;280.00;USD;280.00;USD;1.00;The Grand Restaurant;R999;25.00;US;false
+0c1d2e3f-4a5b-46c7-d8e9-f0a1b2c3d4e5;e4f5a6b7-c8d9-40e1-f2a3-b4c5d6e7f8a9;ENTERTAIN;2023-11-15;Actividad de teambuilding (Bolos);50.00;USD;50.00;USD;1.00;Lucky Strike Lanes;E111;4.00;US;false
+1d2e3f4a-5b6c-47d8-e9f0-a1b2c3d4e5f6;e4f5a6b7-c8d9-40e1-f2a3-b4c5d6e7f8a9;TAXI;2023-11-15;Taxis de regreso para el equipo;15.00;USD;15.00;USD;1.00;Uber;U888;0.00;US;false
+2e3f4a5b-6c7d-48e9-f0a1-b2c3d4e5f6a7;e4f5a6b7-c8d9-40e1-f2a3-b4c5d6e7f8a9;MISC;2023-11-15;Propinas varias;5.00;USD;5.00;USD;1.00;;;0.00;US;false

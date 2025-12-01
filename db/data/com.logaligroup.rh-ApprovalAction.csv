@@ -1,0 +1,5 @@
+code;name;descr;criticality
+OnHold;En espera;En espera de Aprobación;2
+APPROVE;Aprobar;Aprobación positiva;3
+REJECT;Rechazar;Rechazo de la solicitud;1
+SEND_BACK;Devolver;Devolver al empleado para correcciones;5

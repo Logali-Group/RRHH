@@ -1,0 +1,6 @@
+code;name;descr;criticality
+D;Borrador;Solicitud en preparación;2
+S;Enviado;Esperando aprobación;3
+A;Aprobado;Listo para pago;3
+R;Rechazado;No cumple política;1
+C;Cancelado;Cancelado por el usuario;0

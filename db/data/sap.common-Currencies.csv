@@ -1,0 +1,28 @@
+code,symbol,minorUnit,name,descr
+USD,$,2,US Dollar,United States Dollar
+EUR,€,2,Euro,Euro Member Countries
+JPY,¥,0,Yen,Japanese Yen
+GBP,£,2,Pound Sterling,British Pound Sterling
+CHF,CHF,2,Swiss Franc,Swiss Franc
+CAD,C$,2,Canadian Dollar,Canadian Dollar
+AUD,A$,2,Australian Dollar,Australian Dollar
+NZD,NZ$,2,New Zealand Dollar,New Zealand Dollar
+CNY,¥,2,Yuan Renminbi,Chinese Yuan Renminbi
+INR,₹,2,Indian Rupee,Indian Rupee
+BRL,R$,2,Brazilian Real,Brazilian Real
+RUB,₽,2,Russian Ruble,Russian Ruble
+MXN,MX$,2,Mexican Peso,Mexican Peso
+ZAR,R,2,Rand,South African Rand
+KRW,₩,0,Won,South Korean Won
+SGD,S$,2,Singapore Dollar,Singapore Dollar
+HKD,HK$,2,Hong Kong Dollar,Hong Kong Dollar
+SEK,kr,2,Swedish Krona,Swedish Krona
+NOK,kr,2,Norwegian Krone,Norwegian Krone
+DKK,kr,2,Danish Krone,Danish Krone
+SAR,﷼,2,Saudi Riyal,Saudi Riyal
+AED,د.إ,2,UAE Dirham,United Arab Emirates Dirham
+TRY,₺,2,Turkish Lira,Turkish Lira
+IDR,Rp,2,Rupiah,Indonesian Rupiah
+PLN,zł,2,Zloty,Polish Zloty
+THB,฿,2,Baht,Thai Baht
+VND,₫,0,Dong,Vietnamese Dong

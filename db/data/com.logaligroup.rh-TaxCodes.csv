@@ -1,0 +1,5 @@
+code;name;descr;rate
+V0;Exento IVA;Operaciones exentas;0.00
+V1;IVA Estándar;Tipo general (e.g. 21%);21.00
+V2;IVA Reducido;Tipo reducido (e.g. 10%);10.00
+A0;Sin Impuestos;No aplica impuesto;0.00

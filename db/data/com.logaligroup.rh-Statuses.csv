@@ -1,0 +1,4 @@
+code;name;descr;criticality
+A;Activo;Registro activo;3
+I;Inactivo;Registro inactivo temporalmente;2
+W;Retirado;Registro obsoleto;1

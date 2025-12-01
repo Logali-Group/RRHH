@@ -1,0 +1,5 @@
+code;name;descr
+PENDING;Pendiente;Pendiente de procesamiento por tesorería
+PROCESSING;Procesando;Enviado al banco
+PAID;Pagado;Transferencia completada
+FAILED;Fallido;Error en la transferencia
