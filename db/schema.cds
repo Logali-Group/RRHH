@@ -176,6 +176,9 @@ entity LeaveRequests : cuid, managed {
 
 entity LeaveLogs : cuid, managed {
     leaveType        : Association to LeaveTypes;
+    leaveTypeName    : String;
+    ocupation: String;
+    email: String;
     startDate        : Date;
     endDate          : Date;
     totalDays        : Decimal(5, 2);

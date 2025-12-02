@@ -25,6 +25,7 @@ modules:
           srv-url: ${default-url}
     requires:
       - name: rrhh-auth
+      - name: rrhh-destination
   - name: rrhh
     type: approuter.nodejs
     path: app/router
@@ -40,12 +41,12 @@ modules:
           url: ~{srv-url}
           forwardAuthToken: true
       - name: rrhh-auth
+      - name: rrhh-destination
     provides:
       - name: app-api
         properties:
           app-protocol: ${protocol}
           app-uri: ${default-uri}
-
 resources:
   - name: rrhh-auth
     type: org.cloudfoundry.managed-service
@@ -61,3 +62,8 @@ resources:
             - https://*~{app-api/app-uri}/**
     requires:
       - name: app-api
+  - name: rrhh-destination
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: destination
+      service-plan: lite

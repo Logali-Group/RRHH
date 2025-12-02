@@ -1,12 +1,11 @@
 const cds = require('@sap/cds');
-const { SELECT } = require('@sap/cds/lib/ql/cds-ql');
 const moment = require("moment");
 
 module.exports = class HumanResources extends cds.ApplicationService {
 
-    init () {
+   async init () {
 
-        const {Employees,ExpenseRequests, ExpenseLogs, LeaveRequests, LeaveLogs} = this.entities;
+        const {Employees,ExpenseRequests, ExpenseLogs, LeaveRequests, LeaveLogs, VH_LeaveType} = this.entities;
 
         this.on('submit', async (req)=> {
             const id = req.params[0].ID;
@@ -19,14 +18,15 @@ module.exports = class HumanResources extends cds.ApplicationService {
         });
 
         this.on('send', async (req)=> {
-            console.log("Entro aquí");
             const id = req.params[0].ID;
             const result = await SELECT.one.from(LeaveRequests).where({ID: id});
             const employee = await SELECT.one.from(Employees).where({ID: result.employee_ID});
+            const leaveType = await SELECT.one.from(VH_LeaveType).where({code: result.leaveType_code});
             let fullName = employee.fullName;
-            let data = [cds.utils.uuid(),result.employee_ID,fullName, result.leaveType_code, result.startDate,result.endDate,result.totalDays,result.startTime,result.endTime,result.halfDayIndicator,result.reason,'OnHold', id];
-            await INSERT.into(LeaveLogs).columns('ID','employeeID','employeeFullName','leaveType_code','startDate','endDate','totalDays','startTime','endTime','halfDayIndicator','reason','action_code','leaveRequest_ID').rows(data);
+            let data = [cds.utils.uuid(),result.employee_ID,fullName, result.leaveType_code,leaveType.name,employee.empPosition,employee.email,result.startDate,result.endDate,result.totalDays,result.startTime,result.endTime,result.halfDayIndicator,result.reason,'OnHold', id];
+            await INSERT.into(LeaveLogs).columns('ID','employeeID','employeeFullName','leaveType_code','leaveTypeName','ocupation','email','startDate','endDate','totalDays','startTime','endTime','halfDayIndicator','reason','action_code','leaveRequest_ID').rows(data);
             await UPDATE.entity(LeaveRequests).set({status_code: 'S',submissionDate: moment().format("YYYY-MM-DD")}).where({ID: id});
+
         });
 
         this.before(['UPDATE'], LeaveRequests.drafts, async (req) => {
