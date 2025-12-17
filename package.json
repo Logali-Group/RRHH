@@ -5,6 +5,9 @@
   "repository": "https://github.com/Logali-Group/RRHH.git",
   "dependencies": {
     "@cap-js/postgres": "^2.0.6",
+    "@sap-cloud-sdk/connectivity": "^4.2.0",
+    "@sap-cloud-sdk/http-client": "^4.2.0",
+    "@sap-cloud-sdk/resilience": "^4.2.0",
     "@sap/cds": "^9.4.4",
     "@sap/xssec": "^4.11.2",
     "express": "^4",
@@ -28,7 +31,7 @@
         "model": "srv/external/SAP_CP_Workflow_CF",
         "[production]": {
           "credentials": {
-            "destination": "sap_process_automation_service",
+            "destination": "API_BPA",
             "path": "/public/workflow/rest/v1"
           }
         }

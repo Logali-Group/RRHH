@@ -12,14 +12,11 @@
       "db": {
         "kind":"postgres",
         "credentials": {
-          "host":"ies-postgres-cluster-do-user-15105756-0.h.db.ondigitalocean.com",
-          "port":25060,
-          "username":"rrhh",
-          "password":"AVNS_8ouTsvG3K4UhmOAuDFb",
-          "database":"rrhh",
-          "ssl": {
-            "rejectUnauthorized":false
-          }
+          "host":"",
+          "port":1234,
+          "username":"",
+          "password":"",
+          "database":""
         }
       }
     }
